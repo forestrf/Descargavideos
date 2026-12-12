@@ -188,7 +188,7 @@ var jdownloader = false;
 			<nav class="menu" id="menu_scroll" aria-label="Menú principal">
 				<a href="/" class="inicio"><?php echo TXT_MENU_INICIO?></a><a
 				href="/faq#contenido" class="preguntas_frecuentes"><?php echo TXT_MENU_FAQ?></a><a
-				target="_blank" href="http://descargavid.blogspot.com.es/" class="blog"><?php echo TXT_MENU_BLOG?></a><a
+				target="_blank" href="https://web.archive.org/web/20260711115916/http://descargavid.blogspot.com/" class="blog"><?php echo TXT_MENU_BLOG?> (borrado por Blogger)</a><a
 				href="/lab#contenido" class="lab"><?php echo TXT_MENU_LAB?></a><a
 				href="/changelog#contenido" class="changelog"><?php echo TXT_MENU_CHANGELOG?></a><a
 				href="/agradecimientos#contenido" class="agradecimientos"><?php echo TXT_MENU_AGRADECIMIENTOS?></a><a
